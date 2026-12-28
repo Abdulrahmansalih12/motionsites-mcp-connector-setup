@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Harlow & Sons, Barbershop in Berlin</title>
+<meta name="description" content="Haarschnitt, Skin Fade und Heißtuch-Rasur. Leistungen zusammenstellen, Barber wählen, Termin buchen.">
+<meta name="theme-color" content="#0e1613">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e1613'/%3E%3Cpath d='M5 7h22v5H5zM6 12h2v13H6zm5 0h2v13h-2zm5 0h2v13h-2zm5 0h2v13h-2z' fill='%23c99b52'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/marcellus.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#leistungen">Zum Inhalt springen</a>
+
+<header class="nav">
+  <a class="brand" href="#top">Harlow & Sons</a>
+  <nav id="menu" aria-label="Hauptmenü">
+    <a href="#leistungen">Leistungen</a>
+    <a href="#schnitte">Schnitte</a>
+    <a href="#termin">Team & Termin</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+  <a class="btn small" href="#termin">Termin buchen</a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menü</button>
+</header>
+
+<main>
+<section class="walk" id="top" aria-label="Eintreten">
+  <div class="stage">
+    <img class="street" src="assets/street.webp" alt="Barbershop Harlow & Sons bei Nacht, die Glastüren stehen offen" fetchpriority="high">
+    <canvas aria-hidden="true"></canvas>
+    <video class="seek" muted playsinline aria-hidden="true" tabindex="-1"></video>
+    <img class="end-still" src="assets/chair.webp" alt="" loading="lazy">
+    <video class="idle" muted playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+    <video class="idle" muted playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+    <div class="shade"></div>
+    <p class="cue">Scrollen und eintreten
+      <svg viewBox="0 0 28 14" aria-hidden="true"><path d="M2 2l12 10L26 2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+    </p>
+    <div class="payoff">
+      <h1>Ihr Stuhl ist frei.</h1>
+      <p><a class="btn" href="#termin">Termin buchen</a> <a class="btn ghost" href="#leistungen">Leistungen und Preise</a></p>
+    </div>
+    <span class="load" aria-hidden="true"><i></i></span>
+  </div>
+</section>
+
+<div class="sheet">
+
+<section class="services" id="leistungen">
+  <div class="head">
+    <h2>Stellen Sie Ihren Besuch zusammen</h2>
+    <p>Jeder Zinken am Kamm steht für fünf Minuten im Stuhl. Wählen Sie aus, was Sie brauchen: Zeit und Preis rechnen mit.</p>
+  </div>
+  <form class="menu-list" aria-label="Leistungen auswählen"></form>
+  <div class="comb-bar">
+    <svg class="comb" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <div class="sum">
+      <p class="sum-time" aria-live="polite"></p>
+      <p class="sum-price"><span class="sum-note"></span> <strong></strong></p>
+      <a class="btn" href="#termin">Zeit aussuchen</a>
+    </div>
+  </div>
+</section>
+
+<section class="shave">
+  <div class="shave-film">
+    <img src="assets/razor.webp" alt="Rasur mit dem offenen Messer" loading="lazy">
+    <video muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <video muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+  </div>
+  <div class="shave-text">
+    <h2>Heißes Tuch, offenes Messer, dreißig Minuten Ruhe</h2>
+    <p>Erst weicht das Tuch den Bart auf, dann kommt der warme Schaum. Rasiert wird mit frischer Klinge, einmal mit und einmal quer zum Strich. Zum Schluss ein kaltes Tuch und Balsam ohne Alkohol.</p>
+    <button class="btn ghost" data-pick="rasur">Rasur zur Auswahl hinzufügen</button>
+  </div>
+</section>
+
+<section class="cuts" id="schnitte">
+  <div class="head">
+    <h2>Vorher, nachher</h2>
+    <p>Ziehen Sie am Griff und sehen Sie, was ein Termin verändert.</p>
+  </div>
+  <div class="sliders"></div>
+  <div class="looks">
+    <figure><div class="look" style="--x:0%;--y:0%" role="img" aria-label="Slick Back von der Seite"></div><figcaption>Slick Back</figcaption></figure>
+    <figure><div class="look" style="--x:100%;--y:0%" role="img" aria-label="Buzz Cut von hinten"></div><figcaption>Buzz Cut</figcaption></figure>
+    <figure><div class="look" style="--x:0%;--y:100%" role="img" aria-label="Moderner Mullet im Halbprofil"></div><figcaption>Moderner Mullet</figcaption></figure>
+    <figure><div class="look" style="--x:100%;--y:100%" role="img" aria-label="Lockiges Deckhaar von vorn"></div><figcaption>Locken oben</figcaption></figure>
+  </div>
+</section>
+
+<section class="book" id="termin">
+  <div class="head">
+    <h2>Wer darf ran, und wann?</h2>
+    <p class="book-sel"></p>
+  </div>
+  <form class="booking" novalidate>
+    <fieldset class="barbers"><legend>Barber</legend></fieldset>
+    <fieldset class="days"><legend>Tag</legend><div class="day-row"></div></fieldset>
+    <fieldset class="times"><legend>Uhrzeit</legend><div class="time-row"></div></fieldset>
+    <fieldset class="who"><legend>Ihre Angaben</legend>
+      <label>Name <input name="name" autocomplete="name" required></label>
+      <label>Telefon oder E-Mail <input name="kontakt" autocomplete="email" required></label>
+      <p class="err" role="alert"></p>
+      <button class="btn" type="submit">Termin buchen</button>
+      <p class="demo">Demo: Es wird nichts gesendet oder gespeichert.</p>
+    </fieldset>
+  </form>
+  <div class="done" hidden tabindex="-1"></div>
+</section>
+
+<section class="visit" id="kontakt">
+  <div>
+    <h2>Öffnungszeiten</h2>
+    <p class="now"></p>
+    <table class="hours"><tbody></tbody></table>
+  </div>
+  <address>
+    <h2>Kontakt</h2>
+    <p>Harlow & Sons<br>Musterstraße 12<br>10115 Berlin</p>
+    <p><a href="tel:+493023125000">030 23125 000</a><br><a href="mailto:hallo@example.com">hallo@example.com</a></p>
+    <p class="soft">Ohne Termin geht es auch, wenn gerade ein Stuhl frei ist. Rufen Sie kurz an.</p>
+  </address>
+</section>
+
+<footer>
+  <span>Harlow & Sons ist ein erfundener Barbershop. Diese Seite ist ein Entwurf.</span>
+  <a href="#top">Noch einmal eintreten</a>
+</footer>
+</div>
+</main>
+
+<script src="js/mp4box.min.js"></script>
+<script src="js/walk.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

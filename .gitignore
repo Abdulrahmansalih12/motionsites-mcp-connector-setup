@@ -1,0 +1,10 @@
+# Build output (tools/preview.py)
+barbershop-vorschau.html
+barbershop-quellcode.zip
+
+# Local and secret files
+.env
+.env.*
+node_modules/
+__pycache__/
+.DS_Store
