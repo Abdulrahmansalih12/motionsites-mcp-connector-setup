@@ -1,0 +1,1 @@
+# motionsites-mcp-connector-setup
